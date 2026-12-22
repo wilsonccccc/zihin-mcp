@@ -1,4 +1,6 @@
 # Zihin MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zihin-ai-zihin-mcp-5a23efa0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zihin-ai-zihin-mcp-5a23efa0)
+
 
 Connect MCP clients to the [Zihin.ai](https://zihin.ai) agent platform. The hosted MCP
 endpoint is `https://llm.zihin.ai/mcp`. People sign in there with their Zihin account;
